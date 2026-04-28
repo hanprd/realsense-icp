@@ -1,0 +1,11 @@
+# Local environments
+venv/
+.venv/
+
+# Project large folders
+checkpoints/
+calibration_images/
+isaac_sim/
+evercoast/
+stage/
+dereflection/
